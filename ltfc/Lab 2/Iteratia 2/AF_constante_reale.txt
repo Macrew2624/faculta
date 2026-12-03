@@ -1,0 +1,13 @@
+# AFD pentru constante reale MLP: constanta_intreaga . sir_cifre
+states: q0 qIntZero qInt qDot qFraction
+alphabet: ZERO NONZERO DIGIT DOT
+initial_state: q0
+final_states: qFraction
+transitions:
+q0 ZERO qIntZero
+q0 NONZERO qInt
+qInt DIGIT qInt
+qInt DOT qDot
+qIntZero DOT qDot
+qDot DIGIT qFraction
+qFraction DIGIT qFraction

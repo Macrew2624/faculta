@@ -1,0 +1,19 @@
+states: q0 qB q1 qA qd
+
+alphabet: a b
+
+initial_state: q0
+
+final_states: qA qB
+
+transitions:
+q0 b qB
+q0 a q1
+qB b qB
+qB a q1
+q1 a qA
+q1 b qd
+qA a qA
+qA b qd
+qd a qd
+qd q qd

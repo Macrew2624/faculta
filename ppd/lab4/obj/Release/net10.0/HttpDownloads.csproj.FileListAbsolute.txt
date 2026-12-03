@@ -1,0 +1,14 @@
+C:\faculta\ppd\lab4\bin\Release\net10.0\HttpDownloads.exe
+C:\faculta\ppd\lab4\bin\Release\net10.0\HttpDownloads.deps.json
+C:\faculta\ppd\lab4\bin\Release\net10.0\HttpDownloads.runtimeconfig.json
+C:\faculta\ppd\lab4\bin\Release\net10.0\HttpDownloads.dll
+C:\faculta\ppd\lab4\bin\Release\net10.0\HttpDownloads.pdb
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.GeneratedMSBuildEditorConfig.editorconfig
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.AssemblyInfoInputs.cache
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.AssemblyInfo.cs
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.csproj.CoreCompileInputs.cache
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.dll
+C:\faculta\ppd\lab4\obj\Release\net10.0\refint\HttpDownloads.dll
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.pdb
+C:\faculta\ppd\lab4\obj\Release\net10.0\HttpDownloads.genruntimeconfig.cache
+C:\faculta\ppd\lab4\obj\Release\net10.0\ref\HttpDownloads.dll

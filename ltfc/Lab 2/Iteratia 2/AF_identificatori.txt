@@ -1,0 +1,8 @@
+# AFD pentru identificatorii MLP
+states: q0 q1
+alphabet: LETTER_OR_UNDERSCORE LETTER_DIGIT_OR_UNDERSCORE
+initial_state: q0
+final_states: q1
+transitions:
+q0 LETTER_OR_UNDERSCORE q1
+q1 LETTER_DIGIT_OR_UNDERSCORE q1

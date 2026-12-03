@@ -1,0 +1,71 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int raza;
+    cin >> raza;
+    cout << "perimetru = " << 3.14 * raza * 2 << endl;
+    cout << "aria = " << 3.14 * raza * raza;
+}
+
+Conventii:
+- Simbolurile neterminale sunt incadrate intre paranteze unghiulare: < >
+- Conectivele metalingvistice utilizate sunt:
+    ::=  (prin definitie egal)
+    |    (alternativa)
+
+<program> ::= <directiva_include> <directiva_using> <functie_principala>
+
+<directiva_include> ::= #include < <biblioteca> >
+<biblioteca> ::= iostream
+
+<directiva_using> ::= using namespace std ;
+
+<functie_principala> ::= int main ( ) { <lista_instructiuni> }
+
+<lista_instructiuni> ::= <instructiune> | <instructiune> <lista_instructiuni>
+
+<instructiune> ::= <declaratie_variabila>
+                 | <instructiune_citire>
+                 | <instructiune_scriere>
+
+<declaratie_variabila> ::= <tip_de_baza> <identificator> ;
+<tip_de_baza> ::= int
+
+<instructiune_citire> ::= cin >> <identificator> ;
+
+<instructiune_scriere> ::= cout << <lista_iesire> ;
+<lista_iesire> ::= <element_iesire> | <element_iesire> << <lista_iesire>
+<element_iesire> ::= <expresie> | <sir_caractere> | endl
+
+<expresie> ::= <termen>
+             | <expresie> + <termen>
+             | <expresie> - <termen>
+
+<termen> ::= <factor>
+           | <termen> * <factor>
+           | <termen> / <factor>
+
+<factor> ::= <identificator>
+           | <constanta_numerica>
+           | ( <expresie> )
+
+<constanta_numerica> ::= <numar_intreg> | <numar_real>
+<numar_intreg> ::= <cifra> | <cifra> <numar_intreg>
+<numar_real> ::= <numar_intreg> . <numar_intreg>
+
+<sir_caractere> ::= " <caractere> "
+<caractere> ::= <caracter> | <caracter> <caractere>
+<caracter> ::= <litera> | <cifra> | <spatiu> | =
+
+<identificator> ::= <litera> | <litera> <corp_identificator>
+<corp_identificator> ::= <litera> | <cifra> | _ | <litera> <corp_identificator> | <cifra> <corp_identificator> | _ <corp_identificator>
+
+<litera> ::= a | b | c | d | e | f | g | h | i | j | k | l | m 
+           | n | o | p | q | r | s | t | u | v | w | x | y | z
+           | A | B | C | D | E | F | G | H | I | J | K | L | M 
+           | N | O | P | Q | R | S | T | U | V | W | X | Y | Z
+
+<cifra> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+<spatiu> ::=  

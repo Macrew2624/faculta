@@ -1,0 +1,85 @@
+  Atomi lexicali identificati
+  Format: 
+  LINIE   | TIP                   | VALOARE
+  Linia 1	| OPERATOR_PREPROCESSOR | #
+  Linia 1	| CUVANT_REZERVAT       | include
+  Linia 1	| OPERATOR_RELATIONAL   | <
+  Linia 1	| CUVANT_REZERVAT       | iostream
+  Linia 1	| OPERATOR_RELATIONAL   | >
+  Linia 3	| CUVANT_REZERVAT       | using
+  Linia 3	| CUVANT_REZERVAT       | namespace
+  Linia 3	| CUVANT_REZERVAT       | std
+  Linia 3	| DELIMITATOR           | ;
+  Linia 5	| CUVANT_REZERVAT       | int
+  Linia 5	| CUVANT_REZERVAT       | main
+  Linia 5	| DELIMITATOR           | (
+  Linia 5	| DELIMITATOR           | )
+  Linia 5	| DELIMITATOR           | {
+  Linia 6	| CUVANT_REZERVAT       | int
+  Linia 6	| IDENTIFICATOR         | a
+  Linia 6	| DELIMITATOR           | ;
+  Linia 7	| CONSTANTA_INTREAGA    | 0001
+  Linia 8	| CUVANT_REZERVAT       | int
+  Linia 8	| IDENTIFICATOR         | b
+  Linia 8	| DELIMITATOR           | ;
+  Linia 9	| CUVANT_REZERVAT       | cin
+  Linia 9	| OPERATOR_IO           | >>
+  Linia 9	| IDENTIFICATOR         | a
+  Linia 9	| DELIMITATOR           | ;
+  Linia 10	| CUVANT_REZERVAT       | cin
+  Linia 10	| OPERATOR_IO           | >>
+  Linia 10	| IDENTIFICATOR         | b
+  Linia 10	| DELIMITATOR           | ;
+  Linia 11	| CUVANT_REZERVAT       | while
+  Linia 11	| DELIMITATOR           | (
+  Linia 11	| IDENTIFICATOR         | a
+  Linia 11	| OPERATOR_RELATIONAL   | !=
+  Linia 11	| IDENTIFICATOR         | b
+  Linia 11	| DELIMITATOR           | )
+  Linia 11	| DELIMITATOR           | {
+  Linia 12	| CUVANT_REZERVAT       | if
+  Linia 12	| DELIMITATOR           | (
+  Linia 12	| IDENTIFICATOR         | a
+  Linia 12	| OPERATOR_RELATIONAL   | >
+  Linia 12	| IDENTIFICATOR         | b
+  Linia 12	| DELIMITATOR           | )
+  Linia 12	| DELIMITATOR           | {
+  Linia 13	| IDENTIFICATOR         | a
+  Linia 13	| OPERATOR_ATRIBUIRE    | =
+  Linia 13	| IDENTIFICATOR         | a
+  Linia 13	| OPERATOR_ARITMETIC    | -
+  Linia 13	| IDENTIFICATOR         | b
+  Linia 13	| DELIMITATOR           | ;
+  Linia 14	| DELIMITATOR           | }
+  Linia 14	| CUVANT_REZERVAT       | else
+  Linia 14	| DELIMITATOR           | {
+  Linia 15	| IDENTIFICATOR         | b
+  Linia 15	| OPERATOR_ATRIBUIRE    | =
+  Linia 15	| IDENTIFICATOR         | b
+  Linia 15	| OPERATOR_ARITMETIC    | -
+  Linia 15	| IDENTIFICATOR         | a
+  Linia 15	| DELIMITATOR           | ;
+  Linia 16	| DELIMITATOR           | }
+  Linia 17	| DELIMITATOR           | }
+  Linia 18	| CUVANT_REZERVAT       | cout
+  Linia 18	| OPERATOR_IO           | <<
+  Linia 18	| SIR_CARACTERE         | "cmmdc = "
+  Linia 18	| OPERATOR_IO           | <<
+  Linia 18	| IDENTIFICATOR         | a
+  Linia 18	| OPERATOR_IO           | <<
+  Linia 18	| CUVANT_REZERVAT       | endl
+  Linia 18	| DELIMITATOR           | ;
+  Linia 19	| CUVANT_REZERVAT       | return
+  Linia 19	| CONSTANTA_INTREAGA    | 0
+  Linia 19	| DELIMITATOR           | ;
+  Linia 20	| DELIMITATOR           | }
+
+  STATISTICI
+  Total atomi      : 72
+  Cuvinte rezervate: 17
+  Identificatori   : 15
+  Constante        : 2
+  Siruri caractere : 1
+  Operatori        : 14
+  Delimitatori     : 23
+  Atomi invalizi   : 0

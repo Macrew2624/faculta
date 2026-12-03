@@ -1,0 +1,14 @@
+TABELA DE IDENTIFICATORI:
+5 a
+4 i
+1 n
+2 s
+3 x
+
+TABELA DE CONSTANTE:
+5 "suma = "
+3 0
+2 0.00
+4 1
+6 5
+1 9

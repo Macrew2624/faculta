@@ -1,0 +1,67 @@
+================================================================================
+          SPECIFICATIA EBNF PENTRU FISIERUL DE INTRARE AL AUTOMATULUI FINIT
+================================================================================
+
+Gramatica EBNF ce defineste formatul fisierului de intrare pentru reprezentarea 
+unui Automat Finit (determinist sau nedeterminist) M = (Q, Sigma, delta, q0, F).
+
+Notatii EBNF utilizate:
+  ::=   defineste o regula de productie
+  |     alternativa (sau)
+  [ ]   element optional (0 sau 1 aparitii)
+  { }   repetare (0 sau mai multe aparitii)
+  " "   simboluri terminale (literali)
+  ( )   grupare
+
+--------------------------------------------------------------------------------
+1. Reguli Sintactice
+--------------------------------------------------------------------------------
+
+<fisier_af> ::= { <linie_ignorata> }
+                <sectiune_stari>
+                { <linie_ignorata> }
+                <sectiune_alfabet>
+                { <linie_ignorata> }
+                <sectiune_stare_initiala>
+                { <linie_ignorata> }
+                <sectiune_stari_finale>
+                { <linie_ignorata> }
+                <sectiune_tranzitii>
+                { <linie_ignorata> }
+
+<linie_ignorata> ::= [ <spatii> ] [ <comentariu> ] <sfarsit_linie>
+<comentariu>     ::= "#" { <orice_caracter> }
+
+<sectiune_stari> ::= ( "states" | "Q" | "stari" ) [ <spatii> ] ":" [ <spatii> ] <lista_stari> <sfarsit_linie>
+<lista_stari>    ::= <identificator_stare> { <separator> <identificator_stare> }
+
+<sectiune_alfabet> ::= ( "alphabet" | "Sigma" | "alfabet" ) [ <spatii> ] ":" [ <spatii> ] <lista_simboluri> <sfarsit_linie>
+<lista_simboluri>  ::= <simbol> { <separator> <simbol> }
+
+<sectiune_stare_initiala> ::= ( "initial_state" | "q0" | "stare_initiala" ) [ <spatii> ] ":" [ <spatii> ] <identificator_stare> <sfarsit_linie>
+
+<sectiune_stari_finale> ::= ( "final_states" | "F" | "stari_finale" ) [ <spatii> ] ":" [ <spatii> ] [ <lista_stari> ] <sfarsit_linie>
+
+<sectiune_tranzitii> ::= ( "transitions" | "delta" | "tranzitii" ) [ <spatii> ] ":" <sfarsit_linie>
+                         { <linie_tranzitie> | <linie_ignorata> }
+
+<linie_tranzitie> ::= [ <spatii> ] <tranzitie> [ <spatii> ] [ <comentariu> ] <sfarsit_linie>
+
+<tranzitie> ::= <identificator_stare> <spatii> <simbol> <spatii> <identificator_stare>
+              | <identificator_stare> [ <spatii> ] "," [ <spatii> ] <simbol> [ <spatii> ] "->" [ <spatii> ] <identificator_stare>
+              | "(" [ <spatii> ] <identificator_stare> [ <spatii> ] "," [ <spatii> ] <simbol> [ <spatii> ] ")" [ <spatii> ] "->" [ <spatii> ] <identificator_stare>
+
+--------------------------------------------------------------------------------
+2. Elemente Lexicale (Simboluri Terminale)
+--------------------------------------------------------------------------------
+
+<separator>           ::= <spatii> | [ <spatii> ] "," [ <spatii> ]
+<identificator_stare> ::= <litera> { <litera> | <cifra> | "_" }
+<simbol>              ::= <caracter_vizibil_fara_delimitatori>
+<spatii>              ::= ( " " | "\t" ) { " " | "\t" }
+<sfarsit_linie>       ::= "\n" | "\r\n"
+
+<litera>              ::= "a" | ... | "z" | "A" | ... | "Z"
+<cifra>               ::= "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
+<caracter_vizibil_fara_delimitatori> ::= orice caracter ASCII printabil (33..126) 
+                                        cu exceptia caracterelor ':', ',', '#', '(', ')'

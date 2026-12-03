@@ -1,0 +1,7 @@
+6 Q
+7 U
+1 a
+2 b
+4 cat
+3 produs
+5 result

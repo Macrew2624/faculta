@@ -1,0 +1,132 @@
+============================================================
+  Specificarea Minilimbajului de Programare (MLP)
+  Subset al limbajului C++
+============================================================
+
+Conventii BNF:
+  - Simbolurile neterminale sunt incadrate intre paranteze unghiulare: < >
+  - Conectivele metalingvistice utilizate sunt:
+      ::=  (prin definitie egal)
+      |    (alternativa)
+
+<program> ::= <directiva_include> <directiva_using> <functie_principala>
+
+<directiva_include> ::= #include < <biblioteca> >
+<biblioteca> ::= iostream
+
+<directiva_using> ::= using namespace std ;
+
+<functie_principala> ::= int main ( ) { <lista_instructiuni> return 0 ; }
+
+<lista_instructiuni> ::= <instructiune>
+                       | <instructiune> <lista_instructiuni>
+
+<instructiune> ::= <declaratie_variabila>
+                 | <declaratie_struct>
+                 | <instructiune_atribuire>
+                 | <instructiune_citire>
+                 | <instructiune_scriere>
+                 | <instructiune_selectie>
+                 | <instructiune_ciclare>
+
+<declaratie_variabila> ::= <tip_simplu> <identificator> ;
+                         | <tip_simplu> <identificator> = <expresie> ;
+
+<tip_simplu> ::= int | double
+
+<declaratie_struct> ::= struct <identificator> { <lista_campuri> } ;
+<lista_campuri> ::= <declaratie_variabila>
+                  | <declaratie_variabila> <lista_campuri>
+
+<instructiune_atribuire> ::= <identificator> = <expresie> ;
+
+<instructiune_citire> ::= cin >> <identificator> ;
+                        | cin >> <identificator> >> <instructiune_citire_rest>
+<instructiune_citire_rest> ::= <identificator> ;
+                             | <identificator> >> <instructiune_citire_rest>
+
+<instructiune_scriere> ::= cout << <lista_iesire> ;
+<lista_iesire> ::= <element_iesire>
+                 | <element_iesire> << <lista_iesire>
+<element_iesire> ::= <expresie> | <sir_caractere> | endl
+
+<instructiune_selectie> ::= if ( <conditie> ) <bloc>
+                          | if ( <conditie> ) <bloc> else <bloc>
+
+<bloc> ::= <instructiune>
+          | { <lista_instructiuni> }
+
+
+<instructiune_ciclare> ::= <instructiune_while>
+
+<instructiune_while> ::= while ( <conditie> ) <bloc>
+
+<conditie> ::= <expresie> <operator_relational> <expresie>
+
+<operator_relational> ::= < | > | <= | >= | == | !=
+
+<expresie> ::= <termen>
+             | <expresie> + <termen>
+             | <expresie> - <termen>
+
+<termen> ::= <factor>
+           | <termen> * <factor>
+           | <termen> / <factor>
+           | <termen> % <factor>
+
+<factor> ::= <identificator>
+           | <constanta>
+           | ( <expresie> )
+
+
+====REGULI LEXICALE=============================
+
+
+Restrictii identificatori:
+  - Incep cu o litera (a-z, A-Z) sau underscore (_)
+  - Contin doar litere, cifre, sau underscore
+  - Lungime maxima: 8 caractere
+
+<identificator> ::= <litera_sau_underscore>
+                  | <litera_sau_underscore> <corp_identificator>
+
+<litera_sau_underscore> ::= <litera> | _
+
+<corp_identificator> ::= <car_id>
+                       | <car_id> <corp_identificator>
+
+<car_id> ::= <litera> | <cifra> | _
+
+<constanta> ::= <constanta_intreaga> | <constanta_reala>
+
+<constanta_intreaga> ::= 0
+                       | <cifra_nz> <sir_cifre>
+                       | <cifra_nz>
+
+<constanta_reala> ::= <constanta_intreaga> . <sir_cifre>
+
+<sir_cifre> ::= <cifra> | <cifra> <sir_cifre>
+
+<sir_caractere> ::= " <caractere> "
+<caractere> ::= <caracter> | <caracter> <caractere>
+<caracter> ::= <litera> | <cifra> | <spatiu> | = | . | , | ! | ?
+
+<litera> ::= a | b | c | d | e | f | g | h | i | j | k | l | m
+           | n | o | p | q | r | s | t | u | v | w | x | y | z
+           | A | B | C | D | E | F | G | H | I | J | K | L | M
+           | N | O | P | Q | R | S | T | U | V | W | X | Y | Z
+
+<cifra> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+<cifra_nz> ::= 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+
+<spatiu> ::= ' '
+
+Cuvinte rezervate: 
+  int, double, struct, if, else, while, for, do, cin, cout, endl,
+  return, main, using, namespace, std, include
+
+Operatori aritmetici : +  -  *  /  %
+Operatori relationali: <  >  <=  >=  ==  !=
+Operator atribuire   : =
+Operatori I/O        : >>  <<
+Delimitatori         : (  )  {  }  ;  ,  .  "  #  <  >

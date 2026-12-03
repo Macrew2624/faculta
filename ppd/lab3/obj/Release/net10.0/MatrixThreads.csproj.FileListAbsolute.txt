@@ -1,0 +1,14 @@
+C:\faculta\ppd\lab3\bin\Release\net10.0\MatrixThreads.exe
+C:\faculta\ppd\lab3\bin\Release\net10.0\MatrixThreads.deps.json
+C:\faculta\ppd\lab3\bin\Release\net10.0\MatrixThreads.runtimeconfig.json
+C:\faculta\ppd\lab3\bin\Release\net10.0\MatrixThreads.dll
+C:\faculta\ppd\lab3\bin\Release\net10.0\MatrixThreads.pdb
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.GeneratedMSBuildEditorConfig.editorconfig
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.AssemblyInfoInputs.cache
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.AssemblyInfo.cs
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.csproj.CoreCompileInputs.cache
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.dll
+C:\faculta\ppd\lab3\obj\Release\net10.0\refint\MatrixThreads.dll
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.pdb
+C:\faculta\ppd\lab3\obj\Release\net10.0\MatrixThreads.genruntimeconfig.cache
+C:\faculta\ppd\lab3\obj\Release\net10.0\ref\MatrixThreads.dll

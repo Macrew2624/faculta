@@ -1,0 +1,74 @@
+  Atomi lexicali identificati
+  Format: 
+  LINIE   | TIP                   | VALOARE
+  Linia 1	| OPERATOR_PREPROCESSOR | #
+  Linia 1	| CUVANT_REZERVAT       | include
+  Linia 1	| OPERATOR_RELATIONAL   | <
+  Linia 1	| CUVANT_REZERVAT       | iostream
+  Linia 1	| OPERATOR_RELATIONAL   | >
+  Linia 2	| CUVANT_REZERVAT       | using
+  Linia 2	| CUVANT_REZERVAT       | namespace
+  Linia 2	| CUVANT_REZERVAT       | std
+  Linia 2	| DELIMITATOR           | ;
+  Linia 3	| CUVANT_REZERVAT       | int
+  Linia 3	| CUVANT_REZERVAT       | main
+  Linia 3	| DELIMITATOR           | (
+  Linia 3	| DELIMITATOR           | )
+  Linia 4	| DELIMITATOR           | {
+  Linia 5	| IDENTIFICATOR         | float
+  Linia 5	| IDENTIFICATOR         | a
+  Linia 5	| DELIMITATOR           | ;
+  Linia 6	| IDENTIFICATOR         | float
+  Linia 6	| IDENTIFICATOR         | b
+  Linia 6	| DELIMITATOR           | ;
+  Linia 7	| IDENTIFICATOR         | float
+  Linia 7	| ATOM_INVALID          | produsul1
+  Linia 7	| DELIMITATOR           | ;
+  Linia 8	| IDENTIFICATOR         | float
+  Linia 8	| IDENTIFICATOR         | cat
+  Linia 8	| DELIMITATOR           | ;
+  Linia 9	| CUVANT_REZERVAT       | cin
+  Linia 9	| OPERATOR_IO           | >>
+  Linia 9	| IDENTIFICATOR         | a
+  Linia 9	| DELIMITATOR           | ;
+  Linia 10	| CUVANT_REZERVAT       | cin
+  Linia 10	| OPERATOR_IO           | >>
+  Linia 10	| IDENTIFICATOR         | b
+  Linia 10	| DELIMITATOR           | ;
+  Linia 11	| ATOM_INVALID          | produsul1
+  Linia 11	| OPERATOR_ATRIBUIRE    | =
+  Linia 11	| IDENTIFICATOR         | a
+  Linia 11	| OPERATOR_ARITMETIC    | *
+  Linia 11	| IDENTIFICATOR         | b
+  Linia 11	| DELIMITATOR           | ;
+  Linia 12	| IDENTIFICATOR         | cat
+  Linia 12	| OPERATOR_ATRIBUIRE    | =
+  Linia 12	| IDENTIFICATOR         | a
+  Linia 12	| OPERATOR_ARITMETIC    | /
+  Linia 12	| IDENTIFICATOR         | b
+  Linia 12	| DELIMITATOR           | ;
+  Linia 13	| IDENTIFICATOR         | float
+  Linia 13	| IDENTIFICATOR         | result
+  Linia 13	| OPERATOR_ATRIBUIRE    | =
+  Linia 13	| ATOM_INVALID          | produsul1
+  Linia 13	| OPERATOR_ARITMETIC    | -
+  Linia 13	| IDENTIFICATOR         | cat
+  Linia 13	| DELIMITATOR           | ;
+  Linia 14	| CUVANT_REZERVAT       | cout
+  Linia 14	| OPERATOR_IO           | <<
+  Linia 14	| IDENTIFICATOR         | result
+  Linia 14	| DELIMITATOR           | ;
+  Linia 15	| CUVANT_REZERVAT       | return
+  Linia 15	| CONSTANTA_INTREAGA    | 0
+  Linia 15	| DELIMITATOR           | ;
+  Linia 16	| DELIMITATOR           | }
+
+  STATISTICI
+  Total atomi      : 61
+  Cuvinte rezervate: 11
+  Identificatori   : 18
+  Constante        : 1
+  Siruri caractere : 0
+  Operatori        : 12
+  Delimitatori     : 16
+  Atomi invalizi   : 3
